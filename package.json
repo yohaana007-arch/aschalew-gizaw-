@@ -1,0 +1,22 @@
+
+{
+  "name": "aschalew-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Aschalew Gizaw Personal Portfolio",
+  "main": "api/contact.js",
+  "scripts": {
+    "dev": "vercel dev",
+    "start": "vercel dev"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongodb": "^6.20.0",
+    "nodemailer": "^7.0.6"
+  },
+  "devDependencies": {
+    "vercel": "^48.0.0"
+  }
+}
